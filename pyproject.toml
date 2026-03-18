@@ -1,0 +1,44 @@
+[project]
+name = "claude-swarm"
+version = "0.1.0"
+description = "Hollywood hacker screen: dozens of fake Claude Code sessions"
+readme = "README.md"
+authors = [
+    { name = "Sam Texas", email = "351998+heysamtexas@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "textual>=2.0.0",
+    "rich>=14.0.0",
+    "httpx>=0.28.0",
+]
+
+[project.scripts]
+claude-swarm = "claude_swarm.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.10.5,<0.11.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "A", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.9.0",
+    "mypy>=1.14.0",
+    "pytest>=8.0.0",
+]

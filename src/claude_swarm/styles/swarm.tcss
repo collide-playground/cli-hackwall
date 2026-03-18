@@ -1,0 +1,45 @@
+/* Claude Swarm — purple/magenta Claude Code aesthetic */
+
+Screen {
+    background: #1a0a2e;
+    color: #e0d0ff;
+}
+
+PanelGrid {
+    layout: grid;
+    grid-gutter: 1;
+    width: 100%;
+    height: 100%;
+    background: #1a0a2e;
+}
+
+SessionPanel {
+    border: round #7c3aed;
+    background: #0f0520;
+    height: 1fr;
+    width: 1fr;
+}
+
+PanelTitleBar {
+    height: 1;
+    background: #7c3aed;
+    color: #f5f0ff;
+    text-style: bold;
+    padding: 0 1;
+}
+
+PanelStatusBar {
+    height: 1;
+    background: #2d1b4e;
+    color: #a78bfa;
+    padding: 0 1;
+}
+
+.content-log {
+    background: #0f0520;
+    color: #c4b5fd;
+    scrollbar-color: #7c3aed;
+    scrollbar-background: #1a0a2e;
+    padding: 0 1;
+    height: 1fr;
+}
