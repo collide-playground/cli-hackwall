@@ -8,8 +8,8 @@ from typing import ClassVar
 
 from rich.text import Text
 
-from claude_swarm.generators.base import register
-from claude_swarm.generators.live_data import LiveDataGenerator
+from cli_hackwall.generators.base import register
+from cli_hackwall.generators.live_data import LiveDataGenerator
 
 _MODELS = ["opus-4-6", "sonnet-4-6", "opus-4", "sonnet-4", "haiku-4-5"]
 

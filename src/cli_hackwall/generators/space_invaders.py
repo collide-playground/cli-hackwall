@@ -6,8 +6,8 @@ import random
 
 from rich.text import Text
 
-from claude_swarm.generators.base import register
-from claude_swarm.generators.game_common import frame_border_bottom, frame_border_top, frame_row
+from cli_hackwall.generators.base import register
+from cli_hackwall.generators.game_common import frame_border_bottom, frame_border_top, frame_row
 
 _ALIENS = [
     ("\u2554\u2557", "/\\"),   # squid  ╔╗

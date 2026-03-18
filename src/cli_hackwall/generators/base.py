@@ -32,7 +32,7 @@ def register(cls: type) -> type:
 
 def _ensure_imports() -> None:
     """Import all generator modules to trigger registration."""
-    from claude_swarm.generators import (  # noqa: F401
+    from cli_hackwall.generators import (  # noqa: F401
         anthropic_metrics,
         ascii_chart,
         build_output,

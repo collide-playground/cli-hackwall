@@ -8,7 +8,7 @@ from dataclasses import dataclass
 
 from rich.text import Text
 
-from claude_swarm.generators.base import register
+from cli_hackwall.generators.base import register
 
 _CONTRACTS = [
     ("WTI CRUDE", "NYMEX CL", "USD/bbl"),

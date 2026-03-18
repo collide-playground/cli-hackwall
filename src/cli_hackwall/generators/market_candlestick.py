@@ -11,9 +11,9 @@ from dataclasses import dataclass
 
 from rich.text import Text
 
-from claude_swarm.generators.base import register
+from cli_hackwall.generators.base import register
 
-log = logging.getLogger("claude_swarm")
+log = logging.getLogger("cli_hackwall")
 
 _TICKERS: list[tuple[str, str, str]] = [
     ("CL=F", "WTI Crude Oil", "USD/bbl"),
@@ -60,7 +60,7 @@ def _fetch_candles(ticker: str) -> list[Candle] | None:
         resp = httpx.get(
             url,
             timeout=15,
-            headers={"User-Agent": "Mozilla/5.0 claude-swarm/1.0"},
+            headers={"User-Agent": "Mozilla/5.0 cli-hackwall/1.0"},
         )
         resp.raise_for_status()
         data = resp.json()

@@ -6,7 +6,7 @@ import random
 
 from rich.text import Text
 
-from claude_swarm.generators.base import register
+from cli_hackwall.generators.base import register
 
 _CRATES = [
     "serde", "tokio", "axum", "sqlx", "tracing", "hyper", "reqwest",

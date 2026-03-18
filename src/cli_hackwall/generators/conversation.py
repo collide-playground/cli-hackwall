@@ -6,9 +6,9 @@ import random
 
 from rich.text import Text
 
-from claude_swarm.data.file_paths import random_file_path
-from claude_swarm.data.words import random_prompt, random_response, random_thinking
-from claude_swarm.generators.base import register
+from cli_hackwall.data.file_paths import random_file_path
+from cli_hackwall.data.words import random_prompt, random_response, random_thinking
+from cli_hackwall.generators.base import register
 
 _TOOLS = ["Read", "Edit", "Write", "Bash", "Glob", "Grep", "WebSearch", "Agent"]
 

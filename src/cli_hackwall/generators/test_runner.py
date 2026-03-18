@@ -6,8 +6,8 @@ import random
 
 from rich.text import Text
 
-from claude_swarm.data.file_paths import random_file_path
-from claude_swarm.generators.base import register
+from cli_hackwall.data.file_paths import random_file_path
+from cli_hackwall.generators.base import register
 
 _TEST_NAMES = [
     "test_create_user", "test_delete_user", "test_login", "test_logout",

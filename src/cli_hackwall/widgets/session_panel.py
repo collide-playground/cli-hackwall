@@ -11,14 +11,14 @@ from textual.timer import Timer
 from textual.widget import Widget
 from textual.widgets import RichLog, Static
 
-from claude_swarm.chaos import ChaosConfig
-from claude_swarm.generators.base import (
+from cli_hackwall.chaos import ChaosConfig
+from cli_hackwall.generators.base import (
     ContentGenerator,
     create_random_generator,
     release_generator,
 )
 
-log = logging.getLogger("claude_swarm")
+log = logging.getLogger("cli_hackwall")
 
 SPINNERS = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"]
 

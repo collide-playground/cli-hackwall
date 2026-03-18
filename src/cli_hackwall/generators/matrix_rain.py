@@ -6,7 +6,7 @@ import random
 
 from rich.text import Text
 
-from claude_swarm.generators.base import register
+from cli_hackwall.generators.base import register
 
 # Half-width katakana + digits + latin for that authentic Matrix look
 _GLYPHS = (

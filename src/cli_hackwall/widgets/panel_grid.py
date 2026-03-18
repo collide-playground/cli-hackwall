@@ -8,11 +8,11 @@ import random
 
 from textual.widget import Widget
 
-from claude_swarm.chaos import ChaosConfig
-from claude_swarm.data.bot_names import random_bot_name
-from claude_swarm.widgets.session_panel import SessionPanel
+from cli_hackwall.chaos import ChaosConfig
+from cli_hackwall.data.bot_names import random_bot_name
+from cli_hackwall.widgets.session_panel import SessionPanel
 
-log = logging.getLogger("claude_swarm")
+log = logging.getLogger("cli_hackwall")
 
 
 class PanelGrid(Widget):

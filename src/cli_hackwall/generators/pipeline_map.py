@@ -8,7 +8,7 @@ from enum import Enum
 
 from rich.text import Text
 
-from claude_swarm.data.pipeline_data import (
+from cli_hackwall.data.pipeline_data import (
     random_basin,
     random_line_name,
     random_operator,
@@ -16,7 +16,7 @@ from claude_swarm.data.pipeline_data import (
     random_terminal,
     random_well,
 )
-from claude_swarm.generators.base import register
+from cli_hackwall.generators.base import register
 
 LINE_COLORS = ["red", "green", "blue", "yellow", "cyan", "magenta"]
 

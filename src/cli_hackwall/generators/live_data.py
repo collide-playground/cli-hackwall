@@ -10,7 +10,7 @@ from typing import ClassVar
 
 from rich.text import Text
 
-log = logging.getLogger("claude_swarm")
+log = logging.getLogger("cli_hackwall")
 
 
 class LiveDataGenerator:

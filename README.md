@@ -1,4 +1,4 @@
-# claude-swarm
+# cli-hackwall
 
 A Hollywood hacker screen that fills your terminal with fake Claude Code sessions. Every panel scrolls realistic content — conversations, code diffs, test output, build logs, system monitors, ASCII charts — all themed in Claude's purple aesthetic. Anyone walking by will think you've gone full ham.
 
@@ -15,11 +15,11 @@ uv sync
 ## Usage
 
 ```bash
-uv run claude-swarm                # default (chaos=5, auto panel count)
-uv run claude-swarm --chaos 10     # maximum frenzy
-uv run claude-swarm --chaos 1      # calm, few panels
-uv run claude-swarm --panels 16    # start with exactly 16 panels
-uv run claude-swarm --log debug.log  # write debug logs to file
+uv run cli-hackwall                # default (chaos=5, auto panel count)
+uv run cli-hackwall --chaos 10     # maximum frenzy
+uv run cli-hackwall --chaos 1      # calm, few panels
+uv run cli-hackwall --panels 16    # start with exactly 16 panels
+uv run cli-hackwall --log debug.log  # write debug logs to file
 ```
 
 ## Keyboard Controls
@@ -76,7 +76,7 @@ uv run pytest tests/ -v                    # run tests
 ## Project Structure
 
 ```
-src/claude_swarm/
+src/cli_hackwall/
 ├── cli.py              # CLI entry point (--chaos, --panels, --log)
 ├── app.py              # Main Textual app
 ├── chaos.py            # ChaosConfig — derives all timing from one level param
@@ -102,7 +102,7 @@ src/claude_swarm/
 
 ## Adding a new content generator
 
-1. Create a new file in `src/claude_swarm/generators/`
+1. Create a new file in `src/cli_hackwall/generators/`
 2. Decorate your class with `@register` (from `base.py`)
 3. Implement `next_line(self) -> rich.text.Text`
 4. Add the import to `create_random_generator()` in `base.py`

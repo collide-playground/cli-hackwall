@@ -1,6 +1,6 @@
 """Tests for bot name generation."""
 
-from claude_swarm.data.bot_names import random_bot_name, random_task
+from cli_hackwall.data.bot_names import random_bot_name, random_task
 
 
 def test_bot_name_format() -> None:

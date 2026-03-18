@@ -1,4 +1,4 @@
-"""Main Textual application for claude-swarm."""
+"""Main Textual application for cli-hackwall."""
 
 from __future__ import annotations
 
@@ -7,15 +7,15 @@ from pathlib import Path
 from textual.app import App, ComposeResult
 from textual.binding import Binding
 
-from claude_swarm.chaos import ChaosConfig
-from claude_swarm.widgets.panel_grid import PanelGrid
+from cli_hackwall.chaos import ChaosConfig
+from cli_hackwall.widgets.panel_grid import PanelGrid
 
 
-class ClaudeSwarmApp(App[None]):
+class HackwallApp(App[None]):
     """Hollywood hacker screen: dozens of fake Claude Code sessions."""
 
     CSS_PATH = Path(__file__).parent / "styles" / "swarm.tcss"
-    TITLE = "claude-swarm"
+    TITLE = "cli-hackwall"
 
     BINDINGS = [
         Binding("q", "quit", "Quit", show=True),

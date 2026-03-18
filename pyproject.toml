@@ -1,5 +1,5 @@
 [project]
-name = "claude-swarm"
+name = "cli-hackwall"
 version = "0.1.0"
 description = "Hollywood hacker screen: dozens of fake Claude Code sessions"
 readme = "README.md"
@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.scripts]
-claude-swarm = "claude_swarm.cli:main"
+cli-hackwall = "cli_hackwall.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.10.5,<0.11.0"]

@@ -1,6 +1,6 @@
 """Tests for ChaosConfig."""
 
-from claude_swarm.chaos import ChaosConfig
+from cli_hackwall.chaos import ChaosConfig
 
 
 def test_chaos_level_bounds() -> None:

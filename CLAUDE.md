@@ -1,4 +1,4 @@
-# Claude-Swarm
+# CLI-Hackwall
 
 A fake "Hollywood hacker screen" TUI that fills the terminal with animated Claude Code sessions.
 
@@ -6,10 +6,10 @@ A fake "Hollywood hacker screen" TUI that fills the terminal with animated Claud
 
 ```bash
 uv sync                          # install deps
-uv run claude-swarm              # default chaos=5
-uv run claude-swarm --chaos 10   # max chaos
-uv run claude-swarm --panels 12  # explicit panel count
-uv run claude-swarm --log x.log  # debug logging to file
+uv run cli-hackwall              # default chaos=5
+uv run cli-hackwall --chaos 10   # max chaos
+uv run cli-hackwall --panels 12  # explicit panel count
+uv run cli-hackwall --log x.log  # debug logging to file
 ```
 
 ## Quality Checks
@@ -48,7 +48,7 @@ IMPORTANT: Run all three before considering any change complete.
 
 ## Adding a New Generator
 
-1. Create `src/claude_swarm/generators/my_thing.py`
+1. Create `src/cli_hackwall/generators/my_thing.py`
 2. Import `register` from `base`, decorate your class with `@register`
 3. Implement `next_line(self) -> Text`
 4. Add the import to `create_random_generator()` in `base.py`

@@ -6,12 +6,12 @@ import random
 
 from rich.text import Text
 
-from claude_swarm.data.code_snippets import (
+from cli_hackwall.data.code_snippets import (
     random_python_snippet,
     random_rust_snippet,
     random_typescript_snippet,
 )
-from claude_swarm.generators.base import register
+from cli_hackwall.generators.base import register
 
 _LANGUAGES = [
     ("python", random_python_snippet),

@@ -1,4 +1,4 @@
-"""CLI entry point for claude-swarm."""
+"""CLI entry point for cli-hackwall."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ import logging
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        prog="claude-swarm",
+        prog="cli-hackwall",
         description="Hollywood hacker screen: fake Claude Code sessions everywhere",
     )
     parser.add_argument(
@@ -45,9 +45,9 @@ def main(argv: list[str] | None = None) -> None:
             format="%(asctime)s %(name)s %(levelname)s %(message)s",
         )
 
-    from claude_swarm.app import ClaudeSwarmApp
+    from cli_hackwall.app import HackwallApp
 
-    app = ClaudeSwarmApp(
+    app = HackwallApp(
         chaos_level=args.chaos,
         initial_panels=args.panels,
     )

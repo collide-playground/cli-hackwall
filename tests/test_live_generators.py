@@ -8,7 +8,7 @@ W, H = 50, 20
 
 def test_github_commits_placeholder() -> None:
     """GitHubCommitsGenerator should return placeholder when no data."""
-    from claude_swarm.generators.github_commits import GitHubCommitsGenerator
+    from cli_hackwall.generators.github_commits import GitHubCommitsGenerator
 
     gen = GitHubCommitsGenerator()
     line = gen.next_line()
@@ -17,7 +17,7 @@ def test_github_commits_placeholder() -> None:
 
 def test_anthropic_metrics_placeholder() -> None:
     """AnthropicMetricsGenerator should return placeholder or synthetic data."""
-    from claude_swarm.generators.anthropic_metrics import AnthropicMetricsGenerator
+    from cli_hackwall.generators.anthropic_metrics import AnthropicMetricsGenerator
 
     gen = AnthropicMetricsGenerator()
     line = gen.next_line()
@@ -26,7 +26,7 @@ def test_anthropic_metrics_placeholder() -> None:
 
 def test_space_invaders_fixed_frame() -> None:
     """SpaceInvadersGenerator should be fixed_frame and fill panel."""
-    from claude_swarm.generators.space_invaders import SpaceInvadersGenerator
+    from cli_hackwall.generators.space_invaders import SpaceInvadersGenerator
 
     gen = SpaceInvadersGenerator()
     assert gen.fixed_frame is True
@@ -39,7 +39,7 @@ def test_space_invaders_fixed_frame() -> None:
 
 def test_space_invaders_scales() -> None:
     """SpaceInvadersGenerator should adapt to different sizes."""
-    from claude_swarm.generators.space_invaders import SpaceInvadersGenerator
+    from cli_hackwall.generators.space_invaders import SpaceInvadersGenerator
 
     for w, h in [(30, 15), (80, 30), (60, 25)]:
         gen = SpaceInvadersGenerator()
@@ -49,7 +49,7 @@ def test_space_invaders_scales() -> None:
 
 def test_pole_position_fixed_frame() -> None:
     """PolePositionGenerator should be fixed_frame and fill panel."""
-    from claude_swarm.generators.pole_position import PolePositionGenerator
+    from cli_hackwall.generators.pole_position import PolePositionGenerator
 
     gen = PolePositionGenerator()
     assert gen.fixed_frame is True
@@ -61,7 +61,7 @@ def test_pole_position_fixed_frame() -> None:
 
 def test_donkey_kong_fixed_frame() -> None:
     """DonkeyKongGenerator should be fixed_frame and fill panel."""
-    from claude_swarm.generators.donkey_kong import DonkeyKongGenerator
+    from cli_hackwall.generators.donkey_kong import DonkeyKongGenerator
 
     gen = DonkeyKongGenerator()
     assert gen.fixed_frame is True
@@ -73,7 +73,7 @@ def test_donkey_kong_fixed_frame() -> None:
 
 def test_mario_bros_fixed_frame() -> None:
     """MarioBrosGenerator should be fixed_frame and fill panel."""
-    from claude_swarm.generators.mario_bros import MarioBrosGenerator
+    from cli_hackwall.generators.mario_bros import MarioBrosGenerator
 
     gen = MarioBrosGenerator()
     assert gen.fixed_frame is True
@@ -85,7 +85,7 @@ def test_mario_bros_fixed_frame() -> None:
 
 def test_decline_curve_fixed_frame() -> None:
     """DeclineCurveGenerator should be fixed_frame and animate."""
-    from claude_swarm.generators.decline_curve import DeclineCurveGenerator
+    from cli_hackwall.generators.decline_curve import DeclineCurveGenerator
 
     gen = DeclineCurveGenerator()
     assert gen.fixed_frame is True
@@ -102,7 +102,7 @@ def test_decline_curve_fixed_frame() -> None:
 
 def test_pipeline_map_fixed_frame() -> None:
     """PipelineMapGenerator should be fixed_frame and fill panel."""
-    from claude_swarm.generators.pipeline_map import PipelineMapGenerator
+    from cli_hackwall.generators.pipeline_map import PipelineMapGenerator
 
     gen = PipelineMapGenerator()
     assert gen.fixed_frame is True
@@ -115,7 +115,7 @@ def test_pipeline_map_fixed_frame() -> None:
 
 def test_matrix_rain_fixed_frame() -> None:
     """MatrixRainGenerator should be fixed_frame and fill panel."""
-    from claude_swarm.generators.matrix_rain import MatrixRainGenerator
+    from cli_hackwall.generators.matrix_rain import MatrixRainGenerator
 
     gen = MatrixRainGenerator()
     assert gen.fixed_frame is True
@@ -128,7 +128,7 @@ def test_matrix_rain_fixed_frame() -> None:
 
 def test_wargames_fixed_frame() -> None:
     """WarGamesGenerator should be fixed_frame and play tic-tac-toe."""
-    from claude_swarm.generators.wargames import WarGamesGenerator
+    from cli_hackwall.generators.wargames import WarGamesGenerator
 
     gen = WarGamesGenerator()
     assert gen.fixed_frame is True
@@ -143,7 +143,7 @@ def test_wargames_fixed_frame() -> None:
 
 def test_oil_candlestick_fixed_frame() -> None:
     """OilCandlestickGenerator should be fixed_frame and animate."""
-    from claude_swarm.generators.oil_candlestick import OilCandlestickGenerator
+    from cli_hackwall.generators.oil_candlestick import OilCandlestickGenerator
 
     gen = OilCandlestickGenerator()
     assert gen.fixed_frame is True
@@ -163,7 +163,7 @@ def test_oil_candlestick_fixed_frame() -> None:
 
 def test_pumpjack_fixed_frame() -> None:
     """PumpjackGenerator should be fixed_frame and animate."""
-    from claude_swarm.generators.pumpjack import PumpjackGenerator
+    from cli_hackwall.generators.pumpjack import PumpjackGenerator
 
     gen = PumpjackGenerator()
     assert gen.fixed_frame is True
@@ -185,7 +185,7 @@ def test_pumpjack_fixed_frame() -> None:
 
 def test_market_candlestick_fixed_frame() -> None:
     """MarketCandlestickGenerator should render with synthetic fallback."""
-    from claude_swarm.generators.market_candlestick import MarketCandlestickGenerator
+    from cli_hackwall.generators.market_candlestick import MarketCandlestickGenerator
 
     gen = MarketCandlestickGenerator()
     assert gen.fixed_frame is True
@@ -201,7 +201,7 @@ def test_market_candlestick_fixed_frame() -> None:
 
 def test_game_frames_update_state() -> None:
     """Multiple render_frame calls should advance game state."""
-    from claude_swarm.generators.space_invaders import SpaceInvadersGenerator
+    from cli_hackwall.generators.space_invaders import SpaceInvadersGenerator
 
     gen = SpaceInvadersGenerator()
     for _ in range(5):

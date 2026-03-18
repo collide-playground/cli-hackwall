@@ -7,8 +7,8 @@ import random
 
 from rich.text import Text
 
-from claude_swarm.data.pipeline_data import random_basin, random_operator, random_well
-from claude_swarm.generators.base import register
+from cli_hackwall.data.pipeline_data import random_basin, random_operator, random_well
+from cli_hackwall.generators.base import register
 
 _BLOCKS = " ▁▂▃▄▅▆▇█"
 

@@ -2,7 +2,7 @@
 
 from rich.text import Text
 
-from claude_swarm.generators.base import create_random_generator
+from cli_hackwall.generators.base import create_random_generator
 
 
 def test_all_generators_produce_text() -> None:
@@ -30,7 +30,7 @@ def test_generators_produce_multiple_lines() -> None:
 
 def test_persist_flag() -> None:
     """PolePositionGenerator should have persist=True, others should not."""
-    from claude_swarm.generators.pole_position import PolePositionGenerator
+    from cli_hackwall.generators.pole_position import PolePositionGenerator
 
     gen = PolePositionGenerator()
     assert getattr(gen, "persist", False) is True
