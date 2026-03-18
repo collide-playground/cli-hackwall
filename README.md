@@ -1,6 +1,8 @@
 # cli-hackwall
 
-A Hollywood hacker screen that fills your terminal with fake Claude Code sessions. Every panel scrolls realistic content — conversations, code diffs, test output, build logs, system monitors, ASCII charts — all themed in Claude's purple aesthetic. Anyone walking by will think you've gone full ham.
+A Hollywood hacker screen that fills your terminal with fake Claude Code sessions.
+
+![cli-hackwall demo](demo.gif) Every panel scrolls realistic content — conversations, code diffs, test output, build logs, system monitors, ASCII charts — all themed in Claude's purple aesthetic. Anyone walking by will think you've gone full ham.
 
 ## Install
 
